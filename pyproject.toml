@@ -5,6 +5,7 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "gitsource>=0.0.5",
     "grok>=6.2",
     "groq>=1.4.0",
     "jupyter>=1.1.1",
